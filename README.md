@@ -28,6 +28,9 @@ list of homebrew games and ports for playstation 3
 - [Dude Nukem 3D](https://github.com/stingziz0u/EDuke32-PS3) by [stingziz0u](https://github.com/stingziz0u)
 - [Postal](https://github.com/stingziz0u/POSTAL-PS3) by [stingziz0u](https://github.com/stingziz0u)
 - [Super Mario Galaxy](https://github.com/Gadega/Nebulega) by [Gadega](https://github.com/Gadega)
+- [Undertale/Deltarune](https://github.com/meetox80/undertale) by [meetox80](https://github.com/meetox80)
+- [The coffin of Andy and Leyley](https://github.com/meetox80/tcoaal) by [meetox80](https://github.com/meetox80)
+- [OMORI](https://github.com/meetox80/omori) by [meetox80](https://github.com/meetox80)
 
 ## Emulators:
 - [NotDC - Dreamcast emulator](https://github.com/Mayo1970/notdc-ps3) by [Mayo1970](https://github.com/Mayo1970)
