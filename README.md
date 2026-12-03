@@ -31,6 +31,7 @@ list of homebrew games and ports for playstation 3
 - [Undertale/Deltarune](https://github.com/meetox80/undertale) by [meetox80](https://github.com/meetox80)
 - [The coffin of Andy and Leyley](https://github.com/meetox80/tcoaal) by [meetox80](https://github.com/meetox80)
 - [OMORI](https://github.com/meetox80/omori) by [meetox80](https://github.com/meetox80)
+- [Need for Speed III: Hot Pursuit](https://github.com/Buyukcaglar/NFS3) by [Buyukcaglar](https://github.com/Buyukcaglar)
 
 ## Emulators:
 - [NotDC - Dreamcast emulator](https://github.com/Mayo1970/notdc-ps3) by [Mayo1970](https://github.com/Mayo1970)
@@ -46,6 +47,7 @@ list of homebrew games and ports for playstation 3
 - [AcidPS3 Store](https://github.com/AcidPS3-Project/AcidPS3-Store) by [AcidNT3.1](https://github.com/AcidGunner)
 - [Orbit chat](https://github.com/C2V3ZA/orbit-chat-ps3) by [C2V3ZA](https://github.com/C2V3ZA)
 - [CRTube(youtube client focused on CRT TVs)](https://github.com/patnog/crtube) by [patnog](https://github.com/patnog)
+- [PS3 World App](https://github.com/daedra000/ps3world-app) by [daedra](https://github.com/daedra000)
 
 ## Game engines and libraries:
 - [raylib](https://github.com/nbe1233/raylib-ps3) port by [nbe1233](https://github.com/nbe1233)
