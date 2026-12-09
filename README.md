@@ -32,6 +32,7 @@ list of homebrew games and ports for playstation 3
 - [The coffin of Andy and Leyley](https://github.com/meetox80/tcoaal) by [meetox80](https://github.com/meetox80)
 - [OMORI](https://github.com/meetox80/omori) by [meetox80](https://github.com/meetox80)
 - [Need for Speed III: Hot Pursuit](https://github.com/Buyukcaglar/NFS3) by [Buyukcaglar](https://github.com/Buyukcaglar)
+- [Crash Bandicoot(native)](https://github.com/stingziz0u/CellBandicoot) by [stingziz0u](https://github.com/stingziz0u)
 
 ## Emulators:
 - [NotDC - Dreamcast emulator](https://github.com/Mayo1970/notdc-ps3) by [Mayo1970](https://github.com/Mayo1970)
