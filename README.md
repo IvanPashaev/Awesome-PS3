@@ -1,5 +1,5 @@
 # Awesome-PS3
-list of homebrew games and ports for playstation 3
+list of homebrew games, ports, apps, game engines and frameworks for playstation 3
 
 ## Ports from other platforms:
 - [XASH 3D FWGS](https://github.com/Mayo1970/xash3d-fwgs) by [Mayo1970](https://github.com/Mayo1970)
